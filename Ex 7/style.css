@@ -1,0 +1,161 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        ul {
+            display: flex;
+            gap: 50px;
+        }
+
+        ul li {
+            list-style: none;
+        }
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        nav a img {
+            width: 200px;
+        }
+
+        .Translate {
+            position: relative;
+            top: -8px;
+        }
+
+        .Search {
+            position: relative;
+            top: -4px;
+        }
+
+        .review {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: end;
+        }
+
+        .review p {
+            font-size: 52px;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .desc {
+            width: 80vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .desc p {
+            font-size: 40px;
+            text-align: center;
+            
+
+        }
+
+        .DownloadButton {
+
+            align-items: center;
+            width: 20vw;
+            background-color: #51f3ff;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+        }
+
+        .Button{
+            background-color: rgb(77, 234, 255);
+            width: 250px;
+            height: 50px;
+        }
+        .drop{
+            width: 32px;
+        }
+        .download {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container  {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        button{
+            margin: 20px 0px;
+            padding: 20px;
+            border: none;
+            background-color: #00b6d1;
+            border-radius: 10px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            color: white;
+            font-weight: 800;
+
+        }
+       .hotline{
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 10px;
+        font-size: 22px;
+       }
+       /* body{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+
+       } */
+        .downloadContainer {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+       .downloadUltra {
+        width: 80vw;
+        height: 90vh;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        /* justify-content: center;
+        align-content: center; */
+        place-items: center;
+       }
+       .downloads{
+        width: 20vw;
+        background-color: #dfdfdf;
+        /* text-align: center; */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        
+       }
+       .downloads > button {
+        background-color: rgb(72, 173, 72);
+        margin-top: 50px;
+       }
+       #top {   
+        font-size: 10px;
+       }
+       #bottom {
+  font-size: 10px;
+  height: 50px;
+  width: 80%; /* or any width suitable inside .downloads */
+  white-space: normal;
+  word-wrap: break-word; /* or overflow-wrap: break-word; */
+  text-align: center; /* optional: to center text */
+}
